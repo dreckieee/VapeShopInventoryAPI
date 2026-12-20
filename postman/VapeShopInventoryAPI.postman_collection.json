@@ -678,10 +678,6 @@
       "value": ""
     },
     {
-      "key": "json_web_token_179p",
-      "secret": true
-    },
-    {
       "key": "token",
       "value": ""
     }
