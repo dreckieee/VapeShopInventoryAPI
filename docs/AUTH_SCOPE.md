@@ -1,5 +1,5 @@
 VAPESHOPINVENTORYAPI — AUTH SCOPE v2 (v1 Day 190, Nov 2, 2026; revised Day 197, Nov 9, 2026)
-Status: build steps 1-3 and the test login helper are DONE (Days 191-196). Step 4 (protect endpoints by role + public catalog) is designed and not yet built. Every decision below keeps its reason so it can be revisited when a concrete problem shows up; none of it is an iron rule.
+Status: build steps 1-4, 7 and 8 are DONE. Steps 5 (remaining role and auth tests), 6 (rate limiting) and 9 (HTTPS and deploy) are not yet built. Every decision below keeps its reason so it can be revisited when a concrete problem shows up; none of it is an iron rule.
 
 GOALS (ranked)
 1. Showcase another skill in the portfolio (real login + token checking).
@@ -40,7 +40,7 @@ BUILD ORDER
 2. Hasher + first-Owner seeding (DONE Day 192)
 3. Login endpoint + JWT + token validation + /me (DONE Days 193-194)
 3.5. Test login helper, its proof, switch of existing tests to the Owner client (DONE Days 195-196)
-4. Protect endpoints by role + public catalog (designed Day 197, not built)
+4. Protect endpoints by role + public catalog (DONE Day 203)
 5. Role tests and the rest of the test list
 6. Rate limiting
 7. Swagger Authorize button
